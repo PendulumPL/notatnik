@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="write" android:enabled="true" android:icon="@drawable/ic_notebook" android:shortcutShortLabel="@string/write_note">
+        <intent android:action="pl.napozniej.app.WRITE" android:targetPackage="pl.napozniej.app" android:targetClass="pl.napozniej.app.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="search" android:enabled="true" android:icon="@drawable/ic_notebook" android:shortcutShortLabel="@string/search_notes">
+        <intent android:action="pl.napozniej.app.SEARCH" android:targetPackage="pl.napozniej.app" android:targetClass="pl.napozniej.app.MainActivity" />
+    </shortcut>
+</shortcuts>

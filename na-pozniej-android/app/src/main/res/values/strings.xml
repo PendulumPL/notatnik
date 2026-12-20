@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notatnik</string>
+    <string name="write_note">Zapisz myśl</string>
+    <string name="search_notes">Szukaj</string>
+    <string name="widget_empty">Dotknij, by otworzyć notatnik</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">#EDF2F8</item>
+        <item name="android:colorAccent">#203E70</item>
+    </style>
+</resources>

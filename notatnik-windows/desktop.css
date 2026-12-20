@@ -1,0 +1,64 @@
+#np-diary-palettes .np-phone {width:100%; min-height:100vh; --inset:clamp(16px,4vw,48px)}
+#np-diary-palettes .np-home {width:min(100%,1350px); margin:auto}
+#np-diary-palettes .np-inner {width:min(100%,870px); margin:auto; padding-top:22px}
+#np-diary-palettes button:not(:disabled),#np-diary-palettes select {cursor:pointer}
+#np-diary-palettes button:not(:disabled):hover {filter:brightness(.94)}
+#np-diary-palettes .np-phone [data-action=widget] {display:none}
+#np-diary-palettes .np-compose {padding:16px; gap:10px}
+#np-diary-palettes .np-compose .np-save {align-self:stretch; justify-content:center}
+#np-diary-palettes .np-compose .np-editable {min-height:240px}
+#np-diary-palettes .np-typography select {flex:0 1 190px}
+#np-diary-palettes .np-papers {max-width:520px; gap:6px}
+#np-diary-palettes .np-papers canvas {height:50px}
+#np-diary-palettes .np-page:not([data-page=""]) {max-width:550px;margin-inline:auto}
+#np-diary-palettes .np-reminder small {display:block;color:var(--quiet);margin-top:7px;flex-basis:100%}
+#np-diary-palettes .shortcuts {font-size:12px;color:var(--quiet);white-space:pre}
+#np-diary-palettes .np-notes {min-height:280px}
+#np-diary-palettes .np-empty {text-align:center; padding:60px 10px; font-size:16px}
+#np-diary-palettes .np-list:not([data-cols=""]) {grid-template-columns:repeat(auto-fill,minmax(min(100%,var(--width)),1fr));gap:18px}
+#np-diary-palettes .np-list[data-cols="1"] {--width:340px}
+#np-diary-palettes .np-list[data-cols="2"] {--width:214px}
+#np-diary-palettes .np-list[data-cols="3"] {--width:146px}
+#np-diary-palettes .np-list:not([data-cols=""]) button.np-note {padding:16px;aspect-ratio:1.28;max-height:300px;transition:box-shadow .12s}
+#np-diary-palettes .np-list:not([data-cols=""]) button.np-note:hover {box-shadow:0 6px 12px #31260842;filter:none}
+#np-diary-palettes .np-list[data-cols="2"] .np-note .np-note-excerpt {-webkit-line-clamp:6}
+#np-diary-palettes .np-list[data-cols="3"] button.np-note {padding:10px}
+#np-diary-palettes .np-list:not([data-cols=""]) .np-note-title {font-size:20px}
+#np-diary-palettes .np-list:not([data-cols=""]) .np-note-meta {font-size:12px}
+#np-diary-palettes .np-list[data-cols="3"] .np-note .np-note-title {font-size:16px}
+@media(min-width:780px){
+  #np-diary-palettes .np-cards-top {padding-top:24px}
+  #np-diary-palettes .np-calendar {grid-template-columns:1fr minmax(200px,290px) auto;grid-template-areas:'title quote settings';gap:20px;align-items:center;padding-bottom:15px;margin-bottom:16px}
+  #np-diary-palettes .np-calendar:has(.np-quote[hidden]) {grid-template-columns:1fr auto;grid-template-areas:'title settings'}
+  #np-diary-palettes .np-calendar h1 {font-size:36px}
+  #np-diary-palettes .np-calendar p {font-size:14px; margin-top:5px}
+  #np-diary-palettes .np-calendar .np-quote {width:100%;max-width:none;padding:9px 14px}
+  #np-diary-palettes .np-quote blockquote {font-size:14px}
+  #np-diary-palettes .np-calendar [data-action=settings].np-secondary {background:var(--field);padding:8px 15px;font-size:14px}
+  #np-diary-palettes .np-chips {grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+  #np-diary-palettes .np-phone button.np-chip {font-size:14px}
+  #np-diary-palettes .np-notes-head {padding-block:14px}
+  #np-diary-palettes .np-new-dock {display:flex;justify-content:center;gap:12px;padding-block:14px}
+  #np-diary-palettes .np-new-dock button.np-secondary.np-draft-button,#np-diary-palettes .np-new-dock button.np-quick {margin:0}
+}
+@media(max-width:779px){#np-diary-palettes .shortcuts{display:none}}
+#np-diary-palettes .np-phone .np-compose {max-width:620px}
+#np-diary-palettes .np-phone .np-tabs {max-width:620px;margin:0 auto}
+#np-diary-palettes .np-phone .np-entry {width:100%}
+#np-diary-palettes .np-phone .np-new-dock {padding:0}
+#np-diary-palettes .np-phone .np-after {width:min(620px,90%);align-self:center;margin-inline:auto}
+#np-diary-palettes .np-phone .np-notes {min-height:0}
+#np-diary-palettes .np-papers {margin:auto}
+#np-diary-palettes .np-phone .np-typography select {flex:1}
+#np-diary-palettes .np-phone .np-front .np-page {margin-inline:auto}
+#np-diary-palettes .np-phone .np-chips button.np-chip {min-height:38px;font-size:13px;padding:4px 12px}
+#np-diary-palettes .np-phone .np-notes-head h2 {font:500 22px Georgia}
+@media(min-width:780px){
+ #np-diary-palettes .np-phone .np-cards-top {padding-top:15px}
+ #np-diary-palettes .np-phone .np-calendar {margin-bottom:6px;padding-bottom:5px}
+ #np-diary-palettes .np-phone .np-calendar .np-quote {padding:6px 12px 0}
+}
+
+#np-diary-palettes .np-home>.taskbox,#np-diary-palettes .np-home .taskbox{width:min(720px,94%);margin:18px auto}
+#np-diary-palettes .np-tour .np-compose .np-editable{min-height:110px}
+#np-diary-palettes .task-grip{cursor:grab}
